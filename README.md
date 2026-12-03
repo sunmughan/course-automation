@@ -145,3 +145,11 @@ npm run db:studio # Open Prisma Studio
 ## License
 
 MIT
+
+---
+
+## Author
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
